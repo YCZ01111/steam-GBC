@@ -28,7 +28,8 @@
 	background: rgba(var(--main), var(--st-list-transparency)) !important;
 }
 
-._2gSXCB6PbOlMxslr8hm6dm/*库右侧第四层第二类*/ {
+/*[@id="popup_target"]/div/div/div/div/div[3]/div[2]/div[2]/div[1]/div[2]/div[3]/div[1]/div/div[1]*/
+._4jbG0oe2QO4-/*库右侧第四层第二类*/ {
 	background: transparent !important;
 }
 
@@ -44,11 +45,22 @@
 	background: transparent !important;
 }
 
-._3lDczhulqraStjCitLYJ1K/*库右侧第五层第一类，beta*/ {
+/*[@id="popup_target"]/div/div/div/div/div[3]/div[2]/div[2]/div[1]/div[2]/div[3]/div[1]/div/div[1]/div*/
+.v-FPNUwrkrc-/*库右侧第五层第一类*/ {
 	background: transparent !important;
 }
 
-._2sNr7PFYcJZWNkEMCDVVPR/*全部游戏(库右侧第四层第二类)，beta*/ {
+/*[@id="popup_target"]/div/div/div/div/div[3]/div[2]/div[2]/div[1]/div[2]/div[3]/div[1]/div/div[2]/div*/
+.xJCu416q0eo-.shMQ9aPAAXY-  {
+	background: transparent !important;
+}
+
+/*[@id="popup_target"]/div/div/div/div/div[3]/div[2]/div[2]/div[1]/div[2]/div[3]/div[1]/div/div[2]/div*/
+.shMQ9aPAAXY- {
+	background: transparent !important;
+}
+
+._2sNr7PFYcJZWNkEMCDVVPR/*全部游戏(库右侧第四层第二类)*/ {
 	background: transparent !important;
 }
 
